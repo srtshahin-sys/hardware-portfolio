@@ -1,10 +1,10 @@
 # Shahin Sorati Jahromi — Hardware & Embedded Systems Portfolio
 
-End-to-end industrial electronics, STM32 embedded control, PCB layout, and mechatronics builds. This repository documents full-cycle hardware development, from architectural design to physical bench validation.
+End-to-end industrial electronics, STM32 & embedded control, Altium Designer / EAGLE PCB layout, small-batch hardware bring-up, and mechatronics builds. This repository documents full-cycle hardware development, from architectural design and PCB fabrication to physical bench validation.
 
 ## Quick Start
 
-For a comprehensive technical overview and architectural breakdown, please view the portfolio document:
+For a condensed visual overview, please view the portfolio document:
 📄 **[00-Start-Here/Portfolio.pdf](./00-Start-Here/Portfolio.pdf)**
 
 ## Repository Structure
@@ -22,6 +22,9 @@ hardware-portfolio/
 ├── 02-FDM-3D-Printer/
 │   ├── images/
 │   └── README.md
+├── 03-Hoist-Controller/
+│   ├── images/
+│   └── README.md
 └── README.md
 ```
 
@@ -30,13 +33,14 @@ hardware-portfolio/
 | Project | Scope | Core Tech | Status |
 | :--- | :--- | :--- | :--- |
 | [**Industrial Elevator Controller**](./01-Elevator-Controller/README.md) | Main Controller & Car-Top Interface Design | STM32, RS-485, 110V Safety Loops, EAGLE | Bench Validated |
-| [**Custom FDM 3D Printer**](./02-FDM-3D-Printer/README.md) | Full Mechatronic Build & Calibration | FDM Mechanics, Thermal Control, Motion Electronics | Functional |
+| [**Custom FDM 3D Printer**](./02-FDM-3D-Printer/README.md) | Full Mechatronic Build, Enclosure & Klipper Calibration | Linear Rails, Dual-Z, Klipper/Mainsail, Motion Electronics | Functional |
+| [**3-Stop Hydraulic & Traction Hoist Controller**](./03-Hoist-Controller/README.md) | Schematic, 2-Layer PCB, 6-Board Batch & Prototype Assembly | Altium Designer, Opto-Isolated 24V I/O, Dual Relay Drive, HV Isolation Slots | Fabricated & Assembled |
 
 ## Scope & IP Notice
 
-**Important:** To respect intellectual property and NDA agreements, production schematics, Gerber files, complete BOMs, and customer-specific field data are **withheld** from this public repository.
+**Important:** To respect intellectual property and NDA agreements, editable CAD source files (`.SchDoc`/`.PcbDoc`/EAGLE files), production Gerber packages, complete BOMs, compiled/source firmware, and customer-specific field data are **withheld** from this public repository.
 
-Documentation provided here focuses strictly on system architecture, hardware photos, bench test results, and design rationale intended for technical review and competency demonstration.
+Documentation provided here focuses strictly on system architecture, high-level design previews, fabricated hardware photos, bench test results, and design rationale intended for technical review and competency demonstration.
 
 ## Contact
 
